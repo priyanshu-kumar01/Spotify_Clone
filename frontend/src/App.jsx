@@ -10,7 +10,7 @@ function App(){
       <div className='h-[90%] flex'>
           <Sidebar/>
       </div>
-          <Player/>
+      <Player/>
     </div>
   )
 }
